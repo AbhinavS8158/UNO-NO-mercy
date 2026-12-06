@@ -29,7 +29,7 @@ An authoritative real-time multiplayer implementation of **UNO Show ’em No Mer
 
 ## 🛠️ Tech Stack
 
-- **Client**: Flutter (Dart 3.x), `flutter_animate`, `google_fonts`
+- **Client**: Flutter (Dart 3), `flutter_animate`, `google_fonts`
 - **Backend / Database**: Firebase Cloud Firestore & Cloud Functions (TypeScript)
 - **Voice RTC**: LiveKit / WebRTC Server SDK
 - **Security**: Granular Firestore Security Rules with atomic batch transactions
